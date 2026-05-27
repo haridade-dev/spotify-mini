@@ -6,7 +6,7 @@
   "licenses": [
     {
       "client": "Teste 7 dias",
-      "key": "lic-cliente-002",
+      "key": "lic-cliente-001",
       "type": "trial",
       "expires_in": "7",
       "active": true,
